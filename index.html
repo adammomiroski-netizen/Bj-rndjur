@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bildformat – Björndjur</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.5;
+        }
+        .bilder {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .bild-box {
+            border: 1px solid #ccc;
+            padding: 10px;
+            border-radius: 6px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Bildhantering och bildformat: Björndjur</h1>
+
+    <h2>Metod</h2>
+    <p>
+        Jag använde programmet <strong>GIMP</strong> för att ändra storlek och filformat på min bild av ett björndjur 
+        (originalstorlek 185 kB). Jag skalade om bilden till 100×100, 500×500 och 2000×1000 pixlar och exporterade 
+        varje storlek till formaten <strong>JPEG</strong>, <strong>PNG</strong> och <strong>WebP</strong>.
+    </p>
+
+    <h2>100×100 pixlar</h2>
+    <div class="bilder">
+        <div class="bild-box">
+            <img src="bilder/Björndjur100x100.jpg" alt="Björndjur 100x100 JPEG">
+            <p><strong>JPEG:</strong> 5 kB</p>
+        </div>
+        <div class="bild-box">
+            <img src="bilder/björndjur100x100.png" alt="Björndjur 100x100 PNG">
+            <p><strong>PNG:</strong> 23 kB</p>
+        </div>
+        <div class="bild-box">
+            <img src="bilder/björndjur100x100.webp" alt="Björndjur 100x100 WebP">
+            <p><strong>WebP:</strong> 3 kB</p>
+        </div>
+    </div>
+    <p>
+        <strong>Jämförelse:</strong> På en så liten bild syns ingen tydlig skillnad i kvalitet, men WebP tar minst plats (3 kB) medan PNG blir störst (23 kB).
+    </p>
+
+    <h2>500×500 pixlar</h2>
+    <div class="bilder">
+        <div class="bild-box">
+            <img src="bilder/björndjur500x500.jpg" alt="Björndjur 500x500 JPEG">
+            <p><strong>JPEG:</strong> 58 kB</p>
+        </div>
+        <div class="bild-box">
+            <img src="bilder/björndjur500x500.png" alt="Björndjur 500x500 PNG">
+            <p><strong>PNG:</strong> 361 kB</p>
+        </div>
+        <div class="bild-box">
+            <img src="bilder/björndjur500x500.webp" alt="Björndjur 500x500 WebP">
+            <p><strong>WebP:</strong> 25 kB</p>
+        </div>
+    </div>
+    <p>
+        <strong>Jämförelse:</strong> När bilden blir större växer PNG-filen mycket (361 kB). Både JPEG (58 kB) och WebP (25 kB) ser lika skarpa ut men tar betydligt mindre plats.
+    </p>
+
+    <h2>2000×1000 pixlar</h2>
+    <div class="bilder">
+        <div class="bild-box">
+            <img src="bilder/björndjur2000x1000.jpg" alt="Björndjur 2000x1000 JPEG">
+            <p><strong>JPEG:</strong> 290 kB</p>
+        </div>
+        <div class="bild-box">
+            <img src="bilder/björndjur2000x1000.png" alt="Björndjur 2000x1000 PNG">
+            <p><strong>PNG:</strong> 1 918 kB</p>
+        </div>
+        <div class="bild-box">
+            <img src="bilder/björndjur2000x1000.webp" alt="Björndjur 2000x1000 WebP">
+            <p><strong>WebP:</strong> 109 kB</p>
+        </div>
+    </div>
+
+    <h2>För- och nackdelar med formaten</h2>
+    <table>
+        <tr>
+            <th>Format</th>
+            <th>Fördelar</th>
+            <th>Nackdelar</th>
+        </tr>
+        <tr>
+            <td><strong>JPEG</strong></td>
+            <td>Bra för foton och ger ganska små filer (290 kB i 2000×1000). Fungerar överallt.</td>
+            <td>Stöder inte genomskinlig bakgrund och tappar kvalitet om den sparas om många gånger.</td>
+        </tr>
+        <tr>
+            <td><strong>PNG</strong></td>
+            <td>Tappar ingen bildkvalitet och klarar genomskinlig bakgrund.</td>
+            <td>Blir väldigt stor för stora foton (1 918 kB), vilket gör att sidan laddar långsammare.</td>
+        </tr>
+        <tr>
+            <td><strong>WebP</strong></td>
+            <td>Ger allra minst filstorlek (109 kB i 2000×1000) med bra skärpa och stöder genomskinlighet.</td>
+            <td>Fungerar ibland inte i mycket gamla program eller webbläsare.</td>
+        </tr>
+    </table>
+
+</body>
+</html>
